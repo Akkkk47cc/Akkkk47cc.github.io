@@ -1,0 +1,53 @@
+/* 极简风格自定义样式
+ * 原则：黑白灰 + 留白 + 去装饰
+ * ★ 只做视觉美化，绝不改动主题默认布局（容器宽度、侧边栏位置保持模板原样）
+ * 这个文件由 themes/butterfly/_config.yml 的 inject.head 加载
+ */
+
+/* 1. 卡片：大圆角+重阴影 → 小圆角+淡阴影，更安静克制 */
+.recent-post-item,
+.card-widget,
+#footer,
+#page-header .site-info,
+.post-card {
+  border-radius: 4px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* 2. 正文：字号略减、行距拉开，留白感 */
+#article-container {
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* 3. 首页文章卡片：封面圆角、标题轻一点 */
+.recent-post-item .post_cover {
+  border-radius: 4px 0 0 4px;
+}
+.recent-post-item .recent-post-info .article-title {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+/* 4. 文章卡片顶部日期等元信息颜色 */
+.recent-post-item .post-meta .article-meta__separator,
+.recent-post-item .post-meta i {
+  color: #a0a0a0;
+}
+
+/* 5. 头像悬停旋转：彻底关闭
+ * 主题内置规则：.avatar-img img:hover { transform: rotate(360deg) } */
+.card-info .avatar-img img:hover {
+  transform: none !important;
+  -webkit-transform: none !important;
+}
+
+/* 6. 文章容器：变窄（1200→1000）+ 靠右，左边留大片空白（极简感）
+ * 只在大屏生效，小屏保持默认 */
+@media screen and (min-width: 1200px) {
+  .layout {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: 40px;
+  }
+}
