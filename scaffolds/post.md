@@ -1,5 +1,8 @@
 ---
 title: {{ title }}
 date: {{ date }}
-tags:
+permalink: posts/{{ slug }}/
+categories: []
+tags: []
+description: ''
 ---

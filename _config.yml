@@ -5,8 +5,8 @@
 # Site
 title: Knight7's Blog
 subtitle: '记录学习与生活'
-description: ''
-keywords:
+description: 'Knight7 的个人博客，记录机器学习与数学推导的技术笔记，以及关于 AI、生活与未来的随想。'
+keywords: Knight7, 技术笔记, 深度学习, 生活随笔
 author: Knight7
 language: zh-CN
 timezone: 'Asia/Shanghai'
@@ -67,7 +67,13 @@ index_generator:
 # Category & Tag
 default_category: uncategorized
 category_map:
+  技术笔记: tech
+  生活随笔: life
 tag_map:
+  深度学习: deep-learning
+  神经网络: neural-networks
+  人工智能: ai
+  生活思考: thoughts
 
 # Metadata elements
 ## https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta

@@ -3,10 +3,15 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "hexo generate",
+    "build": "hexo clean && hexo generate --bail",
+    "check": "hexo clean && hexo check && hexo generate --bail",
     "clean": "hexo clean",
-    "deploy": "hexo deploy",
-    "server": "hexo server"
+    "server": "npm run preview",
+    "preview": "hexo server --ip 127.0.0.1 --port 4173",
+    "preview:drafts": "hexo server --ip 127.0.0.1 --port 4173 --draft",
+    "new:tech": "hexo new draft --categories 技术笔记",
+    "new:life": "hexo new draft --categories 生活随笔",
+    "publish": "hexo publish"
   },
   "hexo": {
     "version": "8.1.2"

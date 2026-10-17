@@ -18,10 +18,11 @@ nav:
   fixed: false
 
 menu:
-  # Home: / || fas fa-home
-  # List||fas fa-list:
-  #   Music: /music/ || fas fa-music
-  #   Movie: /movies/ || fas fa-video
+  首页: / || fas fa-home
+  技术笔记: /categories/tech/ || fas fa-code
+  生活随笔: /categories/life/ || fas fa-feather-alt
+  文章归档: /archives/ || fas fa-archive
+  关于: /about/ || fas fa-user
 
 # --------------------------------------
 # Code Blocks Settings
@@ -46,14 +47,14 @@ code_blocks:
 # Formal:
 #   icon: link || the description || color
 social:
-  # fab fa-github: https://github.com/xxxxx || Github || '#24292e'
+  fab fa-github: https://github.com/Akkkk47cc || GitHub || '#24292e'
   # fas fa-envelope: mailto:xxxxxx@gmail.com || Email || '#4a7dbe'
 
 # --------------------------------------
 # Image Settings
 # --------------------------------------
 
-favicon: /img/favicon.png
+favicon: /img/avatar-favicon.ico
 
 avatar:
   img: /img/avatar.jpg
@@ -63,7 +64,7 @@ avatar:
 disable_top_img: false
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img:
+default_top_img: /img/blog.jpg
 
 # The banner image of index page
 index_img: /img/blog.jpg
@@ -111,8 +112,8 @@ error_img:
 
 # A simple 404 page
 error_404:
-  enable: false
-  subtitle: 'Page Not Found'
+  enable: true
+  subtitle: '这个页面找不到了，去首页或文章归档看看吧。'
   background: /img/error-page.png
 
 post_meta:
@@ -184,9 +185,9 @@ index_layout: 3
 # 3: auto_excerpt (default)
 # false: do not show the article introduction
 index_post_content:
-  method: 3
+  method: 2
   # If you set method to 2 or 3, the length need to config
-  length: 500
+  length: 160
 
 # --------------------------------------
 # Post Settings
@@ -287,11 +288,11 @@ aside:
     category: true
   card_author:
     enable: true
-    description:
+    description: 技术笔记与生活随想。保持学习，也保留自己的表达。
     button:
       enable: true
       icon: fab fa-github
-      text: Follow Me
+      text: GitHub
       link: https://github.com/Akkkk47cc
   card_announcement:
     enable: false
@@ -311,20 +312,20 @@ aside:
     storage: 10
     avatar: true
   card_categories:
-    enable: false
+    enable: true
     # If set 0 will show all
     limit: 8
     # Choose: none / true / false
     expand: none
     sort_order:
   card_tags:
-    enable: false
+    enable: true
     # If set 0 will show all
     limit: 40
     color: false
     custom_colors:
     # Order of tags, random/name/length
-    orderby: random
+    orderby: name
     # Sort of order. 1, asc for ascending; -1, desc for descending
     order: 1
     sort_order:
